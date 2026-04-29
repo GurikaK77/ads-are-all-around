@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ads Are All Around</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-glow"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Go to home">
+      <span class="brand-logo">AD</span>
+      <span>
+        <strong data-i18n="brandTitle">Ads Are All Around</strong>
+        <small data-i18n="brandSub">Presentation</small>
+      </span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#meaning" data-i18n="navMeaning">Meaning</a>
+      <a href="#places" data-i18n="navPlaces">Places</a>
+      <a href="#influence" data-i18n="navInfluence">Influence</a>
+      <a href="#ethics" data-i18n="navEthics">Ethics</a>
+      <a href="#quiz" data-i18n="navQuiz">Quiz</a>
+    </nav>
+
+    <button class="lang-btn" id="langBtn">ქართული</button>
+  </header>
+
+  <main>
+    <section class="hero section-padding" id="home">
+      <div class="hero-text reveal">
+        <p class="tag" data-i18n="heroTag">Modern school presentation</p>
+        <h1 data-i18n="heroTitle">Ads Are All Around</h1>
+        <p class="hero-lead" data-i18n="heroLead">
+          A short, clear and visual presentation about how advertisements appear in our everyday life and influence our choices.
+        </p>
+
+        <div class="student-box">
+          <p data-i18n="preparedBy">Prepared by</p>
+          <h2 class="student-name">Soso Davitashvili</h2>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#meaning" class="btn primary" data-i18n="startBtn">Start Presentation</a>
+          <a href="#quiz" class="btn ghost" data-i18n="quizBtn">Quick Quiz</a>
+        </div>
+      </div>
+
+      <div class="hero-image reveal">
+        <img src="assets/phone-ads.svg" alt="Smartphone showing sponsored advertisements" />
+      </div>
+    </section>
+
+    <section class="quick-cards section-padding" aria-label="Presentation highlights">
+      <article class="info-card reveal">
+        <span>01</span>
+        <h3 data-i18n="quickOneTitle">Attention</h3>
+        <p data-i18n="quickOneText">Ads are designed to catch our eyes quickly.</p>
+      </article>
+      <article class="info-card reveal">
+        <span>02</span>
+        <h3 data-i18n="quickTwoTitle">Emotion</h3>
+        <p data-i18n="quickTwoText">They often use feelings, music, colors and stories.</p>
+      </article>
+      <article class="info-card reveal">
+        <span>03</span>
+        <h3 data-i18n="quickThreeTitle">Choice</h3>
+        <p data-i18n="quickThreeText">They can affect what we buy, watch or believe.</p>
+      </article>
+    </section>
+
+    <section class="section-padding split" id="meaning">
+      <div class="section-copy reveal">
+        <p class="tag" data-i18n="meaningTag">Chapter 1</p>
+        <h2 data-i18n="meaningTitle">What Is Advertising?</h2>
+        <p data-i18n="meaningText">
+          Advertising is a paid message made to inform, persuade or remind people about a product, service, brand or idea.
+        </p>
+        <div class="mini-list">
+          <p data-i18n="meaningPointOne">It introduces something new.</p>
+          <p data-i18n="meaningPointTwo">It makes a brand memorable.</p>
+          <p data-i18n="meaningPointThree">It encourages people to take action.</p>
+        </div>
+      </div>
+      <div class="image-card reveal">
+        <img src="assets/billboard.svg" alt="Luxury billboard advertisement illustration" />
+      </div>
+    </section>
+
+    <section class="section-padding" id="places">
+      <div class="section-head reveal">
+        <p class="tag" data-i18n="placesTag">Chapter 2</p>
+        <h2 data-i18n="placesTitle">Where Do We See Ads?</h2>
+        <p data-i18n="placesText">Ads are not only on television. They appear almost everywhere around us.</p>
+      </div>
+
+      <div class="place-grid">
+        <article class="place-card reveal">
+          <img src="assets/city-ads.svg" alt="City street with outdoor advertising" />
+          <h3 data-i18n="placeOutdoorTitle">Outdoor Spaces</h3>
+          <p data-i18n="placeOutdoorText">Billboards, buses, shops, streets, stadiums and posters.</p>
+        </article>
+        <article class="place-card reveal">
+          <img src="assets/social-ads.svg" alt="Social media advertising illustration" />
+          <h3 data-i18n="placeDigitalTitle">Digital Platforms</h3>
+          <p data-i18n="placeDigitalText">Websites, apps, games, search engines and social media.</p>
+        </article>
+        <article class="place-card reveal">
+          <img src="assets/media-ads.svg" alt="Streaming and media advertising illustration" />
+          <h3 data-i18n="placeMediaTitle">Media & Entertainment</h3>
+          <p data-i18n="placeMediaText">TV, radio, podcasts, videos, music and live streams.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-padding dark-panel" id="influence">
+      <div class="section-head reveal">
+        <p class="tag" data-i18n="influenceTag">Chapter 3</p>
+        <h2 data-i18n="influenceTitle">How Ads Influence Us</h2>
+        <p data-i18n="influenceText">A good advertisement does more than show a product. It creates a feeling and a reason to choose.</p>
+      </div>
+
+      <div class="influence-grid">
+        <article class="influence-card reveal">
+          <h3 data-i18n="colorTitle">Colors</h3>
+          <p data-i18n="colorText">Colors create mood. Gold can feel luxury, red can feel urgent and blue can feel trustworthy.</p>
+        </article>
+        <article class="influence-card reveal">
+          <h3 data-i18n="storyTitle">Storytelling</h3>
+          <p data-i18n="storyText">Stories make ads easier to remember because people connect with emotions.</p>
+        </article>
+        <article class="influence-card reveal">
+          <h3 data-i18n="socialTitle">Social Proof</h3>
+          <p data-i18n="socialText">Reviews, likes and influencers can make a product look more trusted.</p>
+        </article>
+        <article class="influence-card reveal">
+          <h3 data-i18n="scarcityTitle">Scarcity</h3>
+          <p data-i18n="scarcityText">Words like “limited time” can make people decide faster.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-padding split reverse" id="ethics">
+      <div class="image-card reveal">
+        <img src="assets/ethics-ads.svg" alt="Ethical advertising illustration" />
+      </div>
+      <div class="section-copy reveal">
+        <p class="tag" data-i18n="ethicsTag">Chapter 4</p>
+        <h2 data-i18n="ethicsTitle">Ethics and Media Literacy</h2>
+        <p data-i18n="ethicsText">
+          Ads should be honest, clear and respectful. Media literacy helps us understand the goal behind a message.
+        </p>
+        <div class="mini-list gold-list">
+          <p data-i18n="ethicsPointOne">Check who created the ad.</p>
+          <p data-i18n="ethicsPointTwo">Ask what the ad wants you to do.</p>
+          <p data-i18n="ethicsPointThree">Notice what information is missing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding conclusion">
+      <div class="conclusion-box reveal">
+        <p class="tag" data-i18n="conclusionTag">Conclusion</p>
+        <h2 data-i18n="conclusionTitle">Ads are everywhere, but we can understand them.</h2>
+        <p data-i18n="conclusionText">
+          Advertising is a powerful part of modern life. It can inform and entertain, but it can also influence emotions and decisions. The smart response is awareness and critical thinking.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-padding quiz-section" id="quiz">
+      <div class="quiz-card reveal">
+        <p class="tag" data-i18n="quizTag">Final Part</p>
+        <h2 data-i18n="quizTitle">Quick Quiz</h2>
+        <p data-i18n="quizText">Choose the correct answer.</p>
+
+        <div class="quiz-question">
+          <h3 id="questionText">What is one purpose of advertising?</h3>
+          <div class="answers" id="answers"></div>
+        </div>
+
+        <p class="quiz-result" id="quizResult" data-i18n="quizDefault">Select an answer.</p>
+        <button class="btn primary" id="nextQuestion" data-i18n="nextQuestion">Next Question</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footerText">Presentation website: Ads Are All Around</p>
+    <a href="#home" data-i18n="backTop">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
